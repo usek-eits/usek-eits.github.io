@@ -263,6 +263,81 @@ body{background:#0B1A45!important}
 .grid .card.glass,.grid .card.glass.on{border-color:transparent;box-shadow:0 30px 80px rgba(3,12,40,.35)}
 .pub{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:rgba(255,255,255,.78);margin:2px 0 10px}
 .pub svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* ==== LIGHT THEME: "Starry Night" palette #0C1446 #2B5C92 #B3CDE0 #FFFFFF ==== */
+:root{--ink:#0C1446;--blue:#2B5C92;--pale:#B3CDE0;--ink2:rgba(12,20,70,.74);--ink3:rgba(12,20,70,.6)}
+body{background:#EEF4F9!important;color:var(--ink)}
+.bgfx{background:
+ radial-gradient(ellipse 55% 45% at 0% 100%,rgba(12,20,70,.55),rgba(12,20,70,0) 70%),
+ radial-gradient(ellipse 60% 55% at 0% 0%,rgba(43,92,146,.75),rgba(43,92,146,0) 70%),
+ radial-gradient(ellipse 70% 60% at 100% 60%,#fff,rgba(255,255,255,0) 70%),
+ linear-gradient(150deg,#7FA4C8 0%,#B3CDE0 35%,#E6EFF6 62%,#FFFFFF 85%)}
+.bgfx::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.55) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.55) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:linear-gradient(160deg,#000 0%,rgba(0,0,0,.5) 35%,transparent 60%);mask-image:linear-gradient(160deg,#000 0%,rgba(0,0,0,.5) 35%,transparent 60%)}
+.bgfx .sw{display:none}
+.bgfx .o{mix-blend-mode:normal;opacity:.35}
+.bgfx .o1{background:radial-gradient(circle,#2B5C92 0%,transparent 65%)}
+.bgfx .o2{background:radial-gradient(circle,#FFFFFF 0%,transparent 65%);opacity:.7}
+.bgfx .o3{background:radial-gradient(circle,#B3CDE0 0%,transparent 65%);opacity:.6}
+.bgfx canvas{opacity:.9;mix-blend-mode:normal}
+.logo{filter:brightness(0) saturate(100%) invert(8%) sepia(45%) saturate(4200%) hue-rotate(226deg) brightness(92%)}
+/* hero */
+.bare .hint h1{color:var(--ink);text-shadow:none}
+#ttl .c.scr{color:var(--blue);text-shadow:0 0 14px rgba(43,92,146,.35)}
+.bare .sub,.bare .hr p{text-shadow:none}
+.sub{color:#1E4878}
+.hr p,.corner{color:var(--ink2)}
+.hr .star,.star{stroke:var(--blue)}
+.sec h2{color:var(--ink)}.sec span{color:var(--ink3)}
+.foot{color:var(--ink2)}
+/* tabs */
+.tabs{background:rgba(255,255,255,.55);border-color:rgba(12,20,70,.10)}
+.tab{color:var(--ink2)}
+.tab.on{background:var(--ink);color:#fff}.tab.on .fc{background:rgba(255,255,255,.2)}
+.fc{background:rgba(12,20,70,.08)}
+/* cards */
+.glass{background:linear-gradient(135deg,rgba(255,255,255,.80),rgba(255,255,255,.55));border-color:rgba(255,255,255,.9);box-shadow:0 24px 60px rgba(12,20,70,.14)}
+.grid .card.glass,.grid .card.glass.on{border-color:transparent;box-shadow:0 22px 55px rgba(12,20,70,.13)}
+.card:hover{background:linear-gradient(135deg,rgba(255,255,255,.95),rgba(255,255,255,.75))}
+.card h2{color:var(--ink)}
+.card p{color:var(--ink2)}
+.meta{color:var(--blue)}
+.pub{color:var(--ink3)}
+.rt{color:var(--ink3)}
+.ic{background:rgba(43,92,146,.10);border-color:rgba(43,92,146,.18)}
+.ic svg,.ic svg *{stroke:var(--blue)}
+.new{background:var(--ink);color:#fff}
+.ob{background:var(--ink);color:#fff;box-shadow:0 10px 24px rgba(12,20,70,.25)}
+.card:hover .ob{background:linear-gradient(135deg,#2B5C92,#0C1446);box-shadow:0 14px 30px rgba(12,20,70,.32)}
+.fav{border-color:rgba(12,20,70,.18);background:rgba(255,255,255,.6);color:var(--ink)}
+.fav svg{stroke:var(--ink)}
+.fav:hover{background:#fff}
+.fav.on{background:#F4CF8E;border-color:#E7B864}
+.card .x{border-color:rgba(12,20,70,.18);background:rgba(255,255,255,.6);color:var(--ink)}
+.card .x:hover{background:#fff}
+.empty p{color:var(--ink2)}.empty h3{color:var(--ink)}
+.pillg{color:var(--ink)}.arr{border-color:var(--ink)}.arr svg{stroke:var(--ink)}
+.pillg:hover .arr,.card:hover .arr{background:rgba(12,20,70,.08)}
+/* popup */
+.scrim{background:rgba(12,20,70,.35)}
+.dlg{background:linear-gradient(160deg,rgba(255,255,255,.97),rgba(234,242,248,.97))!important;box-shadow:0 40px 120px rgba(12,20,70,.35);color:var(--ink)}
+.dlg::-webkit-scrollbar-thumb{background:rgba(12,20,70,.2)}
+.dlg .ctop{background:rgba(255,255,255,.88);border-bottom-color:rgba(12,20,70,.08)}
+.dlg .sub{color:var(--blue)}
+.dlg .txt p,.txt p{color:rgba(12,20,70,.88)}
+.dlg h3{color:var(--ink3)}
+.kp,.dlg .kp{background:rgba(179,205,224,.28);border-color:rgba(43,92,146,.16);color:var(--ink)}
+.kp svg,.kp svg *{stroke:var(--blue)}
+.dlg .pbot{border-top-color:rgba(12,20,70,.1)}
+.gal figure{background:rgba(179,205,224,.3)}.gal figcaption{color:var(--ink2)}
+.mini{background:rgba(179,205,224,.25);border-color:rgba(43,92,146,.16);color:var(--ink)}
+.mini:hover{background:rgba(179,205,224,.45)}
+.vis.plain .lg{filter:drop-shadow(0 12px 22px rgba(12,20,70,.18))}
+:focus-visible{outline-color:var(--blue)}
+@media (max-width:600px){
+ .dlg .pbot .pillg{border-color:rgba(12,20,70,.2);background:rgba(255,255,255,.6);color:var(--ink)}
+ .dlg .pbot .pillg:last-child{background:var(--ink);color:#fff;border-color:var(--ink)}
+ .dlg .pbot .pillg:last-child .arr svg{stroke:#fff}
+}
 </style></head><body>
 <div class="bgfx" aria-hidden="true"><div class="sw"></div><i class="o o1"></i><i class="o o2"></i><i class="o o3"></i><canvas id="pt"></canvas></div>
 <div class="wrap">
@@ -334,7 +409,7 @@ for(var i=0;i<n;i++)P.push({x:Math.random(),y:Math.random(),r:(Math.random()*1.6
 function f(){x.clearRect(0,0,W,H);
  for(var i=0;i<P.length;i++){var p=P[i];p.y-=p.v*16;p.t+=.012;if(p.y<-.02){p.y=1.02;p.x=Math.random();}
   var px=(p.x+Math.sin(p.t)*.006)*W,py=p.y*H,al=p.a*(.6+.4*Math.sin(p.t*2));
-  x.beginPath();x.arc(px,py,p.r*dpr,0,6.283);x.fillStyle='rgba(214,232,255,'+al+')';x.shadowColor='rgba(150,205,255,.9)';x.shadowBlur=8*dpr;x.fill();}
+  x.beginPath();x.arc(px,py,p.r*dpr,0,6.283);x.fillStyle='rgba(255,255,255,'+al+')';x.shadowColor='rgba(43,92,146,.6)';x.shadowBlur=8*dpr;x.fill();}
  if(!document.hidden)requestAnimationFrame(f);else setTimeout(function(){requestAnimationFrame(f)},500);}
 requestAnimationFrame(f);
 })();</script>
